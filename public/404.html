@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>404 · Neyar Viruppam · Page not found</title>
+<meta name="robots" content="noindex" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2312090c'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%239dff7a' stroke-width='2'/%3E%3Cpath d='M16 16 L22 8' stroke='%23ff5c61' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+<style>
+:root{
+  --cab:#12090c; --cab2:#1d1014; --bone:#f1e6d6; --ink:#ff5c61; --phos:#9dff7a; --mute:#cdbfae;
+  --close:0;
+  font-family:"Iowan Old Style","Noto Serif Tamil","Noto Serif Devanagari",Georgia,"Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:var(--cab);color:var(--bone);line-height:1.6;padding:16px 14px 56px;
+  background-image:radial-gradient(ellipse 80% 40% at 50% 0,#33191e 0,transparent 70%)}
+main{max-width:680px;margin:0 auto}
+button,input,a{font:inherit}
+:focus-visible{outline:3px solid var(--phos);outline-offset:3px}
+.sr{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.langs{display:flex;gap:8px;flex-wrap:wrap}
+.chip{background:transparent;color:var(--bone);border:1px solid var(--mute);border-radius:6px;padding:6px 12px;cursor:pointer;min-height:40px}
+.chip[aria-pressed="true"]{background:var(--bone);color:var(--cab)}
+.chip:disabled{opacity:.45;cursor:not-allowed}
+h1{font-size:clamp(4rem,24vw,8rem);line-height:.9;margin:22px 0 6px;font-weight:700;letter-spacing:-.04em;color:var(--bone);
+  text-shadow:3px 0 0 #ff5c6155,-3px 0 0 #9dff7a44}
+h1 i{color:var(--ink);font-style:normal}
+.what{font-size:1.15rem;margin:0 0 18px;max-width:34em}
+.escape{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 8px}
+.btn{display:inline-block;text-decoration:none;border:2px solid var(--bone);color:var(--bone);background:transparent;padding:10px 20px;border-radius:6px;cursor:pointer;min-height:44px;font-weight:700}
+.btn.home{background:var(--bone);color:var(--cab)}
+.btn.home.lit{background:var(--phos);border-color:var(--phos);box-shadow:0 0 26px #9dff7a99}
+.dym{min-height:1.6em;margin:0 0 26px;color:var(--mute)}
+.dym a{color:var(--phos)}
+
+/* receiver */
+.radio{background:linear-gradient(180deg,#2b1a1d,#170b0e);border:1px solid #55373d;border-radius:22px;padding:16px;
+  box-shadow:inset 0 1px 0 #ffffff14,0 30px 60px #000a}
+.plate{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.plate h2{margin:0;font-size:1.25rem;line-height:1.2}
+.plate p{margin:0;color:var(--mute);font-size:.9rem}
+.eye{flex:none;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle,#c9ffb4 0,var(--phos) 35%,#0f2a0c 80%);
+  opacity:calc(.18 + var(--close)*.82);box-shadow:0 0 calc(var(--close)*26px) var(--phos),inset 0 0 6px #000;border:2px solid #000}
+.glass{position:relative;height:96px;border-radius:10px;border:2px solid #000;
+  background:linear-gradient(180deg,#0f2210,#08130a);box-shadow:inset 0 0 34px #9dff7a2b,0 1px 0 #ffffff1f;overflow:hidden}
+.glass:focus-within{outline:3px solid var(--phos);outline-offset:3px}
+.tick{position:absolute;bottom:26px;width:1px;height:14px;background:#f1e6d6aa}
+.tick.big{height:26px;background:var(--bone)}
+.tl{position:absolute;bottom:4px;transform:translateX(-50%);font:.78rem ui-monospace,Menlo,Consolas,monospace;color:var(--phos)}
+.worn{position:absolute;bottom:26px;height:28px;width:22px;transform:translateX(-50%);background:radial-gradient(ellipse at bottom,#ff5c6155,transparent 70%)}
+#tuner{position:absolute;inset:0;width:100%;height:100%;margin:0;background:transparent;-webkit-appearance:none;appearance:none;cursor:ew-resize;touch-action:pan-y}
+#tuner::-webkit-slider-runnable-track{height:100%;background:transparent}
+#tuner::-moz-range-track{height:100%;background:transparent}
+#tuner::-webkit-slider-thumb{-webkit-appearance:none;width:4px;height:96px;background:var(--ink);box-shadow:0 0 12px var(--ink);border:0;border-radius:2px}
+#tuner::-moz-range-thumb{width:4px;height:96px;background:var(--ink);box-shadow:0 0 12px var(--ink);border:0;border-radius:2px}
+.read{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:12px 2px 4px}
+.freq{font:2rem ui-monospace,Menlo,Consolas,monospace;color:var(--phos);text-shadow:0 0 12px #9dff7a77}
+.state{color:var(--mute);font-size:.95rem;text-align:right}
+.hint{color:var(--mute);margin:0 2px 14px;font-size:.95rem}
+
+.paper{position:relative;background:var(--bone);color:#2a1a14;border-radius:4px;box-shadow:0 6px 0 #0007;overflow:hidden;min-height:11em}
+.inner{padding:16px 18px;transition:filter .15s,opacity .15s;
+  filter:blur(calc((1 - var(--close))*6px));opacity:calc(.3 + var(--close)*.7)}
+.inner small{display:block;color:#7a2a2e;font-weight:700;margin-bottom:6px;max-width:75%}
+.inner p{margin:0 0 .5em}
+.last{color:#7a2a2e;font-weight:700;border-top:1px dashed #7a2a2e;padding-top:8px;margin-top:10px!important;min-height:3.2em}
+#noise{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;pointer-events:none;opacity:calc((1 - var(--close))*.85)}
+.stamp{position:absolute;top:8px;right:8px;z-index:2;width:62px;height:62px;border-radius:50%;border:2px dashed #7a2a2e;background:transparent;
+  color:#7a2a2e;font:700 .55rem/1.1 ui-monospace,monospace;cursor:pointer;transform:rotate(-12deg);padding:0}
+.secret{margin:12px 2px 0;color:var(--phos);min-height:1.6em}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+.grille{height:26px;margin-top:16px;border-radius:6px;background-color:#0b0507;background-image:radial-gradient(#3a2428 1.3px,transparent 1.7px);background-size:8px 8px}
+.game{margin-top:14px;padding:12px 14px;border:1px dashed #e0b85a;border-radius:10px;background:#1b1308}
+.game[hidden],.game [hidden]{display:none}
+.game p{margin:0 0 10px;color:#f3d98b}
+.grow{display:flex;gap:8px;flex-wrap:wrap}
+.rec{border-color:#e0b85a;color:#f3d98b;text-align:left}
+.rec:disabled{opacity:.5}
+footer{margin-top:24px;color:var(--mute);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <div class="langs" role="group" aria-label="Language / மொழி / भाषा">
+    <button class="chip" data-lang="en" aria-pressed="true">English</button>
+    <button class="chip" data-lang="ta" aria-pressed="false">தமிழ்</button>
+    <button class="chip" data-lang="hi" aria-pressed="false">हिन्दी</button>
+  </div>
+
+  <h1>404<i>.</i></h1>
+  <p class="what" id="what"></p>
+  <div class="escape">
+    <a class="btn home" id="home" href="/"></a>
+    <button class="btn" id="back" type="button"></button>
+  </div>
+  <p class="dym" id="dym"></p>
+
+  <section class="radio" aria-labelledby="show">
+    <div class="plate">
+      <div><h2 id="show"></h2><p id="sub"></p></div>
+      <div class="eye" aria-hidden="true"></div>
+    </div>
+
+    <div class="glass" id="glass">
+      <input id="tuner" type="range" min="30" max="50" step="0.1" value="30" aria-describedby="hint state" aria-label="Tuner" />
+    </div>
+
+    <div class="read"><span class="freq" id="freq">30.0</span><span class="state" id="state" aria-live="polite"></span></div>
+    <p class="hint" id="hint"></p>
+
+    <div class="paper">
+      <div class="inner">
+        <small id="from"></small>
+        <p id="body"></p>
+        <p class="last"><span id="typed" aria-hidden="true"></span><span class="sr" id="lastsr"></span></p>
+      </div>
+      <canvas id="noise" aria-hidden="true"></canvas>
+      <button class="stamp" id="stamp" type="button" aria-label="Postmark">Taranga-<br>mbadi<br>~~~</button>
+    </div>
+    <p class="secret" id="secret" aria-live="polite"></p>
+
+    <div class="game" id="game" hidden>
+      <p id="gmsg" aria-live="polite"></p>
+      <div class="grow" id="records" role="group" aria-label="Records"></div>
+    </div>
+
+    <div class="ctrl">
+      <button class="chip" id="auto" type="button"></button>
+      <button class="chip" id="snd" type="button" aria-pressed="false"></button>
+      <button class="chip" id="dl" type="button" disabled></button>
+    </div>
+    <div class="grille" aria-hidden="true"></div>
+  </section>
+
+  <footer id="foot"></footer>
+</main>
+
+<script>
+(function(){
+  var TARGET=40.4, RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var KNOWN={'/':['home','hom','homee','index','main','start','veedu','ghar','house']}; // edit: add your real routes here
+  var path=decodeURIComponent(location.pathname).slice(0,60)||'/';
+  var $=function(i){return document.getElementById(i)};
+  var tuner=$('tuner'), lang='en', locked=false, soundOn=false, stampClicks=0, gameShown=false, played=false, wrongPick=false;
+
+  var T={
+    en:{what:"This address doesn't exist on this site, so there is no page to show. Nothing is broken on your side.",
+      home:"Go home",back:"Go back",show:"Neyar Viruppam",sub:"Listeners' requests. Off air.",
+      hint:"The station went silent. Turn the dial to 40.4 MHz to read its last letter.",
+      search:"Searching…",near:"Almost there…",locked:"Signal locked",
+      from:function(n,t){return "Letter from "+n+", "+t},
+      body:function(p,s){return "To the station, about \""+p+"\". I asked for the song \""+s+"\" last week. Did you play it? The address I wrote is gone now."},
+      last:"Last request of the night: everyone, please get home safe. The way home is lit.",
+      on:"Sound: on",off:"Sound: off",auto:"Tune for me",dl:"Save the letter",
+      dym:function(){return "Did you mean Home?"},tuner:"Tuner",ask:function(n,s){return n+" asked for \""+s+"\". Pick the record to play."},wrong:"That is not the one. Try another record.",played:"Request played. The station can rest now. Home is lit.",
+      secret:"Dansborg Fort, Tharangambadi, 1620. This station's first signal was a ship's bell. You found the stamp.",
+      foot:"HTTP 404. The page you asked for does not exist. This letter is made from the address you typed."},
+    ta:{what:"இந்த முகவரி இந்தத் தளத்தில் இல்லை, அதனால் காட்ட பக்கம் இல்லை. உங்கள் பக்கம் எதுவும் உடையவில்லை.",
+      home:"வீட்டுக்குப் போ",back:"பின்னால் போ",show:"நேயர் விருப்பம்",sub:"நேயர்களின் கடிதங்கள். ஒலிபரப்பு நின்றுவிட்டது.",
+      hint:"நிலையம் அமைதியாகிவிட்டது. கடைசிக் கடிதத்தைப் படிக்க டயலை 40.4 MHz-க்குத் திருப்புங்கள்.",
+      search:"தேடுகிறது…",near:"கிட்டத்தட்ட வந்துவிட்டது…",locked:"சிக்னல் கிடைத்தது",
+      from:function(n,t){return t+"-இலிருந்து "+n+" எழுதிய கடிதம்"},
+      body:function(p,s){return "நிலையத்துக்கு, \""+p+"\" பற்றி. போன வாரம் \""+s+"\" பாடலைக் கேட்டிருந்தேன். போட்டீர்களா? நான் எழுதிய முகவரி இப்போது இல்லை."},
+      last:"இன்றிரவின் கடைசி விருப்பம்: எல்லோரும் பத்திரமாக வீடு போய்ச் சேருங்கள். வீட்டுக்கான வழி எரிகிறது.",
+      on:"ஒலி: இயக்கம்",off:"ஒலி: நிறுத்தம்",auto:"எனக்காக ட்யூன் செய்",dl:"கடிதத்தைச் சேமி",
+      dym:function(){return "வீடு என்று சொல்ல வந்தீர்களா?"},tuner:"ட்யூனர்",ask:function(n,s){return n+" கேட்ட பாடல் \""+s+"\". அந்தத் தட்டைத் தேர்ந்தெடுங்கள்."},wrong:"இது அந்தப் பாடல் இல்லை. வேறு தட்டை முயற்சி செய்யுங்கள்.",played:"விருப்பம் ஒலிபரப்பானது. நிலையம் இனி இளைப்பாறலாம். வீடு ஒளிர்கிறது.",
+      secret:"டான்ஸ்போர்க் கோட்டை, தரங்கம்பாடி, 1620. இந்த நிலையத்தின் முதல் சிக்னல் ஒரு கப்பல் மணி. நீங்கள் முத்திரையைக் கண்டுபிடித்துவிட்டீர்கள்.",
+      foot:"HTTP 404. நீங்கள் கேட்ட பக்கம் இல்லை. நீங்கள் தட்டச்சு செய்த முகவரியிலிருந்து இந்தக் கடிதம் உருவானது."},
+    hi:{what:"यह पता इस साइट पर मौजूद नहीं है, इसलिए दिखाने को कोई पेज नहीं है। आपकी तरफ़ से कुछ नहीं टूटा।",
+      home:"घर चलें",back:"वापस जाएँ",show:"फ़रमाइशी गीत",sub:"श्रोताओं के पत्र। प्रसारण बंद है।",
+      hint:"स्टेशन चुप हो गया है। आख़िरी चिट्ठी पढ़ने के लिए डायल को 40.4 MHz पर घुमाइए।",
+      search:"खोज रहा है…",near:"लगभग पहुँच गए…",locked:"सिग्नल मिल गया",
+      from:function(n,t){return t+" से "+n+" का पत्र"},
+      body:function(p,s){return "स्टेशन को, \""+p+"\" के बारे में। मैंने पिछले हफ़्ते \""+s+"\" गाना माँगा था। बजाया क्या? जो पता मैंने लिखा था, वह अब नहीं है।"},
+      last:"आज रात की आख़िरी फ़रमाइश: सब सुरक्षित घर पहुँचें। घर का रास्ता रोशन है।",
+      on:"आवाज़: चालू",off:"आवाज़: बंद",auto:"मेरे लिए ट्यून करें",dl:"चिट्ठी सहेजें",
+      dym:function(){return "क्या आप घर कहना चाहते थे?"},tuner:"ट्यूनर",ask:function(n,s){return n+" ने \""+s+"\" माँगा था। सही रिकॉर्ड चुनिए।"},wrong:"यह वह गाना नहीं है। दूसरा रिकॉर्ड आज़माइए।",played:"फ़रमाइश बज गई। स्टेशन अब आराम कर सकता है। घर का रास्ता रोशन है।",
+      secret:"डैन्सबोर्ग किला, तरंगमबाड़ी, 1620। इस स्टेशन का पहला सिग्नल एक जहाज़ की घंटी था। आपने मुहर ढूँढ ली।",
+      foot:"HTTP 404। आपका माँगा हुआ पेज मौजूद नहीं है। यह चिट्ठी आपके टाइप किए पते से बनी है।"}
+  };
+
+  // a different letter for every broken URL
+  function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
+  var names=["Selvi","Murugan","Kavitha","Abdul","Meena","Raju","Fatima","Dinesh","Lakshmi","Joseph","Anbu","Revathi"];
+  var towns=["Tharangambadi","Karaikal","Nagapattinam","Mayiladuthurai","Thanjavur","Poompuhar","Sirkazhi","Velankanni"];
+  var songs=["Kadal Karai Kaadhal","Oor Thirumbum Paattu","Nilavu Vaanoli","Mazhai Kaalam Munnaal","Veedu Varum Vaanam","Thendral Thoothu"];
+  var h=hash(path),N=names[h%names.length],TW=towns[(h>>>4)%towns.length],S=songs[(h>>>8)%songs.length];
+
+  // dial scale
+  var glass=$('glass');
+  for(var i=30;i<=50;i++){
+    var p=(i-30)/20*100, d=document.createElement('div');
+    d.className='tick'+(i%5===0?' big':''); d.style.left=p+'%'; glass.insertBefore(d,tuner);
+    if(i%5===0){var l=document.createElement('div');l.className='tl';l.style.left=p+'%';l.textContent=i;glass.insertBefore(l,tuner)}
+  }
+  var w=document.createElement('div');w.className='worn';w.style.left=((TARGET-30)/20*100)+'%';glass.insertBefore(w,tuner);
+
+  // static
+  var cv=$('noise'),cx=cv.getContext('2d');cv.width=120;cv.height=90;
+  var img=cx.createImageData(120,90),fr=0;
+  function noise(){for(var i=0;i<img.data.length;i+=4){var v=Math.random()*255|0;img.data[i]=img.data[i+1]=img.data[i+2]=v;img.data[i+3]=255}cx.putImageData(img,0,0)}
+  function loop(){if(!document.hidden&&(fr++%3===0))noise();requestAnimationFrame(loop)}
+  noise(); if(!RM)requestAnimationFrame(loop);
+
+  // sound (WebAudio, no files, off by default)
+  var ctx,ng;
+  function audio(){
+    var AC=window.AudioContext||window.webkitAudioContext;if(!AC)return false;
+    if(!ctx){ctx=new AC();var b=ctx.createBuffer(1,ctx.sampleRate*2,ctx.sampleRate),d=b.getChannelData(0);
+      for(var i=0;i<d.length;i++)d[i]=Math.random()*2-1;
+      var s=ctx.createBufferSource();s.buffer=b;s.loop=true;ng=ctx.createGain();ng.gain.value=0;s.connect(ng).connect(ctx.destination);s.start()}
+    if(ctx.state==='suspended')ctx.resume();return true}
+  function bell(){
+    if(!soundOn||!ctx)return;
+    [[523,.12],[1046,.05],[1568,.025]].forEach(function(p){
+      var o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=p[0];
+      g.gain.setValueAtTime(p[1],ctx.currentTime);g.gain.exponentialRampToValueAtTime(.0001,ctx.currentTime+2.6);
+      o.connect(g).connect(ctx.destination);o.start();o.stop(ctx.currentTime+2.7)})}
+  $('snd').addEventListener('click',function(){
+    if(!soundOn){if(!audio())return;soundOn=true}else{soundOn=false;if(ng)ng.gain.value=0}
+    text();update()});
+
+  // typewriter
+  var tw;
+  function segs(s){return window.Intl&&Intl.Segmenter?Array.from(new Intl.Segmenter(lang).segment(s),function(x){return x.segment}):Array.from(s)}
+  function typeLast(){
+    clearInterval(tw);var full=T[lang].last;$('lastsr').textContent=locked?full:'';
+    if(!locked){$('typed').textContent='';return}
+    if(RM){$('typed').textContent=full;return}
+    var a=segs(full),i=0;$('typed').textContent='';
+    tw=setInterval(function(){i++;$('typed').textContent=a.slice(0,i).join('');if(i>=a.length)clearInterval(tw)},35)}
+
+  function lev(a,b){var m=[],i,j;for(i=0;i<=a.length;i++)m[i]=[i];for(j=0;j<=b.length;j++)m[0][j]=j;
+    for(i=1;i<=a.length;i++)for(j=1;j<=b.length;j++)m[i][j]=Math.min(m[i-1][j]+1,m[i][j-1]+1,m[i-1][j-1]+(a[i-1]===b[j-1]?0:1));
+    return m[a.length][b.length]}
+  function guess(){
+    var segsP=path.toLowerCase().split('/').filter(Boolean);
+    for(var r in KNOWN)for(var s=0;s<segsP.length;s++)for(var k=0;k<KNOWN[r].length;k++)
+      if(lev(segsP[s],KNOWN[r][k])<=1)return r;
+    return null}
+
+  function text(){
+    var t=T[lang];document.documentElement.lang=lang;
+    $('what').textContent=t.what;$('home').textContent=t.home;$('back').textContent=t.back;
+    $('show').textContent=t.show;$('sub').textContent=t.sub;$('hint').textContent=t.hint;
+    $('from').textContent=t.from(N,TW);$('body').textContent=t.body(path,S);
+    $('foot').textContent=t.foot;tuner.setAttribute('aria-label',t.tuner);
+    $('snd').textContent=soundOn?t.on:t.off;$('snd').setAttribute('aria-pressed',soundOn);
+    $('auto').textContent=t.auto;$('dl').textContent=t.dl;
+    $('secret').textContent=stampClicks>=3?t.secret:'';
+    var g=guess(),dm=$('dym');dm.textContent='';
+    if(g){var a=document.createElement('a');a.href=g;a.textContent=t.dym();dm.appendChild(a)}
+    document.querySelectorAll('[data-lang]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===lang)});
+    gameText();typeLast()}
+
+  function buildRecs(){
+    var others=songs.filter(function(x){return x!==S}),a=others[(h>>>12)%others.length],bi=(h>>>16)%others.length;
+    while(others[bi]===a)bi=(bi+1)%others.length;
+    var recs=[a,others[bi]];recs.splice((h>>>20)%3,0,S);
+    var box=$('records');box.textContent='';
+    recs.forEach(function(r){var b=document.createElement('button');b.type='button';b.className='chip rec';b.textContent='\u266a '+r;
+      b.addEventListener('click',function(){pick(r)});box.appendChild(b)})}
+  function pick(r){
+    if(played)return;
+    if(r===S){played=true;wrongPick=false;tune()}else wrongPick=true;
+    gameText()}
+  function tune(){
+    if(!soundOn||!ctx)return;
+    [392,440,523,440,523,659,523].forEach(function(f,i){
+      var o=ctx.createOscillator(),g=ctx.createGain(),at=ctx.currentTime+i*.3;o.type='triangle';o.frequency.value=f;
+      g.gain.setValueAtTime(.0001,at);g.gain.exponentialRampToValueAtTime(.08,at+.03);g.gain.exponentialRampToValueAtTime(.0001,at+.28);
+      o.connect(g).connect(ctx.destination);o.start(at);o.stop(at+.3)})}
+  function gameText(){
+    var t=T[lang];$('game').hidden=!gameShown;
+    $('gmsg').textContent=played?t.played:(wrongPick?t.wrong:t.ask(N,S));
+    $('records').querySelectorAll('button').forEach(function(b){b.disabled=played});
+    $('home').classList.toggle('lit',locked||played)}
+
+  function update(){
+    var t=T[lang],f=parseFloat(tuner.value),diff=Math.abs(f-TARGET),close=Math.max(0,1-diff/5);
+    var was=locked;locked=diff<0.16;
+    if(locked)close=1;
+    document.documentElement.style.setProperty('--close',close.toFixed(3));
+    $('freq').textContent=f.toFixed(1);
+    $('state').textContent=locked?t.locked:(diff<1.5?t.near:t.search);
+    $('dl').disabled=!locked;
+    if(ng)ng.gain.value=soundOn?(locked?.01:.02+.12*(1-close)):0;
+    if(locked&&!gameShown)gameShown=true;gameText();if(locked!==was){typeLast();if(locked)bell()}}
+  tuner.addEventListener('input',update);
+
+  $('auto').addEventListener('click',function(){
+    var from=parseFloat(tuner.value),t0=performance.now();
+    if(RM){tuner.value=TARGET;update();return}
+    (function step(n){var k=Math.min(1,(n-t0)/1400);tuner.value=(from+(TARGET-from)*(1-Math.pow(1-k,3))).toFixed(1);update();if(k<1)requestAnimationFrame(step)})(t0)});
+  $('stamp').addEventListener('click',function(){stampClicks++;if(stampClicks>=3)$('secret').textContent=T[lang].secret});
+  $('back').addEventListener('click',function(){if(history.length>1)history.back();else location.href='/'});
+  document.querySelectorAll('[data-lang]').forEach(function(b){b.addEventListener('click',function(){lang=b.dataset.lang;text();update()})});
+
+  // save the letter as a PNG
+  $('dl').addEventListener('click',function(){
+    var t=T[lang],c=document.createElement('canvas');c.width=1080;c.height=1350;var x=c.getContext('2d');
+    x.fillStyle='#12090c';x.fillRect(0,0,1080,1350);
+    x.fillStyle='#f1e6d6';x.fillRect(90,170,900,980);
+    var ff='Georgia,"Noto Serif Tamil","Noto Serif Devanagari",serif';
+    x.fillStyle='#ff5c61';x.font='700 120px '+ff;x.fillText('404',90,125);
+    x.fillStyle='#7a2a2e';x.font='700 34px '+ff;x.fillText(t.from(N,TW),130,250);
+    function wrap(s,y,sz,col,wt){x.fillStyle=col;x.font=wt+' '+sz+'px '+ff;var ln='',w=s.split(' ');
+      for(var i=0;i<w.length;i++){var tst=ln+w[i]+' ';if(x.measureText(tst).width>820&&ln){x.fillText(ln,130,y);y+=sz*1.5;ln=w[i]+' '}else ln=tst}
+      x.fillText(ln,130,y);return y+sz*1.5}
+    var y=wrap(t.body(path,S),330,40,'#2a1a14','400');
+    wrap(t.last,y+50,40,'#7a2a2e','700');
+    x.fillStyle='#cdbfae';x.font='28px '+ff;x.fillText(t.show+' · 40.4 MHz',90,1240);
+    c.toBlob(function(b){var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='neyar-viruppam-letter.png';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)})});
+
+  var pref=(navigator.language||'en').slice(0,2);if(T[pref])lang=pref;
+  buildRecs();text();update();
+})();
+</script>
+</body>
+</html>
