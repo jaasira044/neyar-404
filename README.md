@@ -57,7 +57,7 @@ npm run build      # outputs dist/ including dist/404.html
 
 ## Credits
 
-- Page design, code and copy: YOUR NAME
+- Page design, code and copy: JAASIRA MI
 - Tools: React and Vite (template), system fonts only
 - Audio: generated in the browser with WebAudio, no third-party audio
 - The 1620 date in the secret message refers to the founding of Dansborg Fort in Tharangambadi (Tranquebar)
